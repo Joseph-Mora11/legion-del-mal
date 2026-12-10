@@ -8,7 +8,8 @@
 ![Último commit](https://img.shields.io/github/last-commit/joseph-mora11/legion-del-mal)
 ![Licencia](https://img.shields.io/github/license/joseph-mora11/legion-del-mal?cacheSeconds=60)
 
-# 🦹‍♂️ La Legión del Mal - Desde Remoto
+
+# 🦹‍♂️ La Legión del Mal - Desde Remoto y local
 
 > _"El mundo no se conquista con fuerza bruta, se conquista con un buen plan y control de versiones."_
 > — Lex Luthor, fundador
