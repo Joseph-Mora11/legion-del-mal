@@ -11,3 +11,9 @@ Spiderman, también conocido como Peter Parker, es un superhéroe ficticio que a
 - Doctor Octopus (Dr. Otto Octavius): Un científico brillante con brazos mecánicos que le otorgan fuerza y habilidades sobrehumanas.
 - Venom: Un simbionte alienígena que se une a un huésped humano, otorgándole poderes similares a los de Spiderman, pero con una personalidad más agresiva y violenta.
 - Sandman (Flint Marko): Un criminal que puede transformarse en arena, lo que le permite cambiar de forma y tamaño a voluntad.
+
+## Debilidades
+- A pesar de sus habilidades, Spiderman es vulnerable a ataques físicos y a la exposición a ciertos químicos que pueden afectar su fuerza y agilidad. Además, su sentido arácnido no siempre puede detectar todos los peligros, dejándolo expuesto a ataques sorpresa.
+- Su vida personal también es un punto débil, ya que sus seres queridos a menudo se ven involucrados en sus conflictos con los villanos, lo que puede distraerlo y ponerlos en peligro.
+- Su identidad secreta como Peter Parker es un riesgo constante, ya que si se descubre, podría poner en peligro a sus amigos y familiares.
+- Spiderman también enfrenta desafíos emocionales y psicológicos, lidiando con la culpa y la responsabilidad de sus acciones como superhéroe, lo que puede afectar su juicio y desempeño en situaciones críticas.
