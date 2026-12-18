@@ -14,6 +14,19 @@ on:
           - Brainiac
           - Darkseid
           - Sinestro
+      
+      mensaje:
+        description: "Escribe el mensaje que quieres enviar"
+        default: "La misión fue un éxito"
+      
+      prioridad:
+        description: "¿Qué villano envía el mensaje?"
+        required: true
+        type: choice
+        options:
+          - Normal
+          - Alta
+          - Crítica
 
 
 jobs:
