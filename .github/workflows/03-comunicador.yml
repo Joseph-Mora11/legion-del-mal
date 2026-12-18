@@ -26,11 +26,11 @@ on:
         options:
           - eyes
           - ghostbusters
-          - charizardvice
+          - chito
           - wizard
       
       prioridad:
-        description: "¿Qué villano envía el mensaje?"
+        description: "Nivel de prioridad"
         required: true
         type: choice
         options:
