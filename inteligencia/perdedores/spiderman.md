@@ -18,5 +18,8 @@ Spiderman, también conocido como Peter Parker, es un superhéroe ficticio que a
 - Su identidad secreta como Peter Parker es un riesgo constante, ya que si se descubre, podría poner en peligro a sus amigos y familiares.
 - Spiderman también enfrenta desafíos emocionales y psicológicos, lidiando con la culpa y la responsabilidad de sus acciones como superhéroe, lo que puede afectar su juicio y desempeño en situaciones críticas.
 
-
 ## Estrategia recomendada
+- Mantener la distancia: Aprovechar su agilidad y reflejos para mantener a Spiderman a distancia y evitar que se acerque lo suficiente para usar sus telarañas.
+- Ataques sorpresa: Utilizar ataques rápidos y sorpresivos para desorientarlo y aprovechar cualquier momento de vulnerabilidad.
+- Neutralizar su sentido arácnido: Emplear tácticas que puedan confundir o distraer su sentido arácnido, como el uso de humo, luces brillantes o ruidos fuertes.
+- Aprovechar su vida personal: Si es posible, utilizar su preocupación por sus seres queridos como una forma de distraerlo o manipularlo, aunque esto puede ser éticamente cuestionable.
