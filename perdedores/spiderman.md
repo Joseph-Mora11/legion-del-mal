@@ -17,3 +17,6 @@ Spiderman, también conocido como Peter Parker, es un superhéroe ficticio que a
 - Su vida personal también es un punto débil, ya que sus seres queridos a menudo se ven involucrados en sus conflictos con los villanos, lo que puede distraerlo y ponerlos en peligro.
 - Su identidad secreta como Peter Parker es un riesgo constante, ya que si se descubre, podría poner en peligro a sus amigos y familiares.
 - Spiderman también enfrenta desafíos emocionales y psicológicos, lidiando con la culpa y la responsabilidad de sus acciones como superhéroe, lo que puede afectar su juicio y desempeño en situaciones críticas.
+
+
+## Estrategia recomendada
