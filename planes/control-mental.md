@@ -8,3 +8,10 @@ Estos son los planes de control mental que se pueden usar en el juego. Cada plan
 2. Asegúrate de tener suficientes puntos de control mental para activar el plan.
 3. Aplica el efecto del plan de control mental según las reglas del juego.
 4. Registra el uso del plan de control mental en tu hoja de personaje o en el registro del juego.
+
+
+## Plan de escape
+
+- Costo: 3 puntos de control mental
+- Efecto: Permite al jugador escapar de una situación peligrosa o de un enemigo que lo esté persiguiendo. El jugador puede moverse a un lugar seguro sin ser detectado.
+- Requisitos: El jugador debe estar en una situación de peligro o ser perseguido por un enemigo.

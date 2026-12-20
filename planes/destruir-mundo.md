@@ -9,3 +9,10 @@ Estos son los planes para destruir el mundo:
 4. Manipular el clima global para causar desastres naturales a gran escala, como huracanes, terremotos y tsunamis.
 5. Controlar los recursos esenciales como el agua y los alimentos, creando escasez y caos en la población mundial.
 6. Difundir propaganda y desinformación para sembrar el miedo y la desconfianza entre las naciones, debilitando la cooperación internacional.
+
+
+## Plan de escape
+- Vamos a crear un plan de escape para los jugadores que quieran evitar la destrucción del mundo. Este plan les permitirá escapar de la situación peligrosa y buscar refugio en un lugar seguro.
+- Primero, los jugadores deben identificar un lugar seguro donde puedan refugiarse. Esto puede ser una ciudad lejana, una isla desierta o un refugio subterráneo.
+- Luego, deben planificar su ruta de escape, evitando las áreas peligrosas y los enemigos que puedan estar persiguiéndolos.
+- Finalmente, deben ejecutar su plan de escape con cuidado y rapidez, asegurándose de no ser detectados por los enemigos y llegando a su lugar seguro sin incidentes.
